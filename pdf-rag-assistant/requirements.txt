@@ -1,0 +1,8 @@
+openai
+streamlit
+chromadb
+pydantic
+python-dotenv
+pypdf
+sentence-transformers
+torch
