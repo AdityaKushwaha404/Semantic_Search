@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+backend.log
+backend.pid
+logs/
+temp.pdf
+web/.env.local
+web/.next/
+web/node_modules/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.log
+**/*.pid
